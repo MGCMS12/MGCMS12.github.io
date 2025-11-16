@@ -1,0 +1,40 @@
+.titre-fond {background-image: url("photo1.jpg"); background-size: cover; background-position: center;
+     color: white; padding: 40px; text-align: center; border-radius: 10px;
+}
+
+body {background-color:beige;margin:0; border: 5px solid; padding: 20px; margin: 20px; height: 100vh;
+}
+.elem1 {font-size: 1.2em ; width: 700px; margin: 0 auto; margin-left: 100px;
+}
+ .boite1 {width: 500px; margin: 0 auto;
+}
+ .texte-style{ font-size: 18px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.boite2 {width: 500px; margin: 0 auto;
+}
+
+ .bouton1 {display: inline-block; padding: 20 px 30 px; background-color: rgb(120, 144, 163);
+         color: rgb(7, 5, 5); text-decoration: royalblue; border-radius: 5px ; font-size: 16px; font-weight: bold; 
+         cursor: pointer; transition:background-color 0.3s;
+        }
+         .bouton1:hover {background-color: rgb(196, 32, 32);
+        }
+.bouton2 {display: inline-block; padding: 20 px 30 px; background-color: rgb(120, 144, 163);
+         color: rgb(7, 5, 5); text-decoration: royalblue; border-radius: 5px ; font-size: 16px; font-weight: bold; 
+         cursor: pointer; transition:background-color 0.3s;
+        }
+         .bouton2:hover {background-color: rgb(196, 32, 32);
+        }
+
+        .titre-centre {text-align: center;
+
+        }
+
+        .bulle {
+    background-color: rgb(115, 115, 170); padding: 15px 25px; border-radius: 40px; border: 1px solid;
+    font-size: 16px; box-shadow: 1px 1px 5px green; text-align: center; display: flex; justify-content: center;
+    align-items: center;
+}
+.titre-centre {text-align: center;
+}

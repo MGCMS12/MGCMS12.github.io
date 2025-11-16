@@ -1,0 +1,17 @@
+body {background-image: url(photo1.jpg);}
+.titre-centre { text-align: center;}
+
+.liste-bulles {
+    display: flex; flex-direction:column ;gap: 30px; max-width: 400px; margin: 40px auto;
+}
+.bulle {
+    background-color: rgb(115, 115, 170); padding: 15px 25px; border-radius: 40px; border: 1px solid;
+    font-size: 16px; box-shadow: 1px 1px 5px green; text-align: center; display: flex; justify-content: center;
+    align-items: center;
+}
+
+.bulle1 {
+    background-color: rgb(115, 115, 170); padding: 15px 25px; border-radius: 40px; border: 1px solid;
+    font-size: 16px; box-shadow: 1px 1px 5px green; text-align: center; display: flex; justify-content: center;
+    align-items: center;
+}
